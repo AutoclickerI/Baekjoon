@@ -1,0 +1,1 @@
+print(f'{86/eval(input()):.1f}')
