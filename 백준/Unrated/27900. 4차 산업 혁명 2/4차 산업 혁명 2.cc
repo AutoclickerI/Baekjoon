@@ -1,2 +1,2 @@
 #import<ios>
-void init(){}int next_move(std::string s){int h=4,v=3;for(int c:s)v^=v/2^"}E0Iq'+E>v0y!f4@?pH2fDe1/rJ$0=j5=j^B}d2< )>IxNOFn~Q7| (KPc2<]@!{%[&|bO$;X1+%CX}"[(h+=c)%80];return v&7;}
+void init(){}int next_move(std::string s){int h=0,v=5;for(int c:s)v^=v/2^"xg'_WAGK:NOl[S[+`o_?.=2yrhY#{1(o7#@qzrB=6D'2*gT#(X9g5ya-D#D$r%FO;UY5wKk<Vm"[(h+=c)%75];return v&7?:3;}
