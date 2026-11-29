@@ -1,2 +1,2 @@
 #include<string>
-void init(){}int next_move(std::string s){auto x=stoull(s,0,16);auto p="BJ^]0'M5_=MAE3MY+:3HZY%5A//%:'MU'5/;!<E.&=:Z]74*^b^K4ON=^7TSM#5[0]B-2P)&7-8G_+Q3['NJb@KK[1<#ZE+'";return(p[x%97]^p[x%91]^p[x%93]/8)&7;}
+void init(){}int next_move(std::string s){int h=8,v=6;for(int c:s)v^=v/2^"<Rghr:!Gn>!Cn18DI +k}0Q9g~*;w:D~c?1 }ZXiNzV0'@t{+0I{xlL<6g^l`[q6nHf?>NBZYoki%c|-={"[(h+=c)%82];return v&7;}
