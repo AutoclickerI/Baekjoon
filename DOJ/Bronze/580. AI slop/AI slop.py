@@ -1,0 +1,1 @@
+for i in[*open(0)][2::2]:print('HAuIm asnl ompa d e'['ai'in i::2])
