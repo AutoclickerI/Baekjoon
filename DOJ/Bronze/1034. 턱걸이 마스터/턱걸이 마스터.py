@@ -1,2 +1,1 @@
-N=int(input())-1
-print(5+N//5,4+(N+1)//5,3+(N+2)//5,2+(N+3)//5,1+(N+4)//5)
+n=int(input());print(*[(n+i)//5-5for i in b'1-)%!'])
