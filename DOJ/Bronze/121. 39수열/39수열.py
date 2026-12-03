@@ -1,0 +1,1 @@
+print('39 '*int(input()))
