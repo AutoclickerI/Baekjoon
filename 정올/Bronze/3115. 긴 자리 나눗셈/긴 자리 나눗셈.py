@@ -1,0 +1,1 @@
+for i in zip(*[map(int,open(0))]*2):n,m=sorted(i);0<n!=print(m//n)
