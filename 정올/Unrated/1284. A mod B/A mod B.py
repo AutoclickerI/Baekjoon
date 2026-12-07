@@ -1,0 +1,1 @@
+for i in open(0):print(int(i)%42)
