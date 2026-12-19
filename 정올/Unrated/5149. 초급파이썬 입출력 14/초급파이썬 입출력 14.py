@@ -1,0 +1,1 @@
+print(n:=eval(input()),n*10,sep='\n')
