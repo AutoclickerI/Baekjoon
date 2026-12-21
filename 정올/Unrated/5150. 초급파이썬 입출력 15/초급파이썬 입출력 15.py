@@ -1,0 +1,1 @@
+print(n:=eval(input()),'+',n,'=',n+n)
