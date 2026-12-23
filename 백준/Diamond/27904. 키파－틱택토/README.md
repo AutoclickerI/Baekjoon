@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 31256 KB, 시간: 40 ms
+메모리: 102712 KB, 시간: 595 ms, 언어: PyPy3, 점수: 27904점
 
 ### 분류
 
@@ -12,7 +12,7 @@
 
 ### 제출 일자
 
-2023년 5월 29일 23:35:23
+2026년 11월 29일 22:02:28
 
 ### 문제 설명
 
@@ -21,32 +21,32 @@
 <p>키파는 틱택토가 너무 단순한 놀이라고 생각해서, 틱택토를 더욱 확장한 키파-틱택토를 만들었습니다. 키파-틱택토는 유비트의 판 모양과 비슷한 4×4 판에서 진행하며, X부터 시작하여 번갈아 가며 판을 한 칸씩 채웁니다. 각 칸을 아래와 같이 부르겠습니다.</p>
 
 <table class="table table-bordered" style="width: 400px; border: 0; border-collapse: collapse; margin: 0 auto;">
-	<tbody>
-		<tr>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0; border-left: 0;">1행 1열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0;">1행 2열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0;">1행 3열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0; border-right: 0;">1행 4열</td>
-		</tr>
-		<tr>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-left: 0;">2행 1열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">2행 2열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">2행 3열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-right: 0;">2행 4열</td>
-		</tr>
-		<tr>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-left: 0;">3행 1열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">3행 2열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">3행 3열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-right: 0;">3행 4열</td>
-		</tr>
-		<tr>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-left: 0; border-bottom: 0;">4행 1열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-bottom: 0;">4행 2열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-bottom: 0;">4행 3열</td>
-			<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-bottom: 0; border-right: 0;">4행 4열</td>
-		</tr>
-	</tbody>
+<tbody>
+<tr>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0; border-left: 0;">1행 1열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0;">1행 2열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0;">1행 3열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-top: 0; border-right: 0;">1행 4열</td>
+</tr>
+<tr>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-left: 0;">2행 1열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">2행 2열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">2행 3열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-right: 0;">2행 4열</td>
+</tr>
+<tr>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-left: 0;">3행 1열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">3행 2열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle;">3행 3열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-right: 0;">3행 4열</td>
+</tr>
+<tr>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-left: 0; border-bottom: 0;">4행 1열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-bottom: 0;">4행 2열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-bottom: 0;">4행 3열</td>
+<td style="border: 3px solid #666; width: 100px; height: 100px; font-size: 24px; text-align: center; vertical-align: middle; border-bottom: 0; border-right: 0;">4행 4열</td>
+</tr>
+</tbody>
 </table>
 
 <p>키파는 틱택토의 승리 조건도 너무 단순하다고 생각했고, 비기는 경우가 있는 것도 마음에 안 들어서, 승리 조건 역시 바꾸었습니다. 일단 판을 모두 채워 X가 여덟 개, O가 여덟 개 있는 상황에서, 아래와 같은 승리 조건에 따라 승자를 결정합니다.</p>
@@ -68,4 +68,62 @@
 ### 출력 
 
  <p>각각의 테스트 케이스에 대해, <code>KIPA WINS</code>, <code>HAVANA WINS</code>, <code>KIPA DECLARES A WIN</code>, <code>HAVANA DECLARES A WIN</code> 중 하나를 한 줄에 출력합니다.</p>
+
+### 채점 규칙
+
+<p>서브태스크에 특별한 제약이 없다면, 각 테스트 케이스가 맞은 것으로 인정되기 위해서는 다음의 규칙을 따라야 합니다.</p>
+
+<ul>
+<li>현재 상태에서 키파가 승리를 선언하여 승리할 수 있는 경우 <code>KIPA DECLARES A WIN</code>을 출력해야 합니다.</li>
+<li>현재 상태에서 아바나가 승리를 선언하여 승리할 수 있는 경우 <code>HAVANA DECLARES A WIN</code>을 출력해야 합니다.</li>
+<li>그렇지 않고 계속 진행해야 하는 경우, 키파와 아바나가 모두 최선을 다했을 때, 키파가 이긴다면 <code>KIPA WINS</code>를, 아바나가 이긴다면 <code>HAVANA WINS</code>를 출력해야 합니다.</li>
+</ul>
+
+### 서브태스크 1 (2점)
+
+<p>이 서브태스크의 모든 테스트 케이스의 입력에서 <code>X</code>는 1행 1열, 2행 3열과 4행 1열 세 개에만 주어지며, <em>D</em> = 1입니다.</p>
+
+<p>더불어 이 서브태스크에서는 각 테스트 케이스의 채점을 다음과 같은 방식으로 진행합니다.</p>
+
+<ol>
+<li>정답과 출력의 첫째 단어가 일치하는지 확인합니다. 불일치하면 <span class="result-text result-wa">틀렸습니다</span>를 받습니다.</li>
+<li>일치하면 이 테스트 케이스에 대해서는 맞은 것으로 처리됩니다.</li>
+</ol>
+
+<p>예를 들어, 정답이 <code>HAVANA DECLARES A WIN</code>이고, <code>HAVANA WINS</code>를 출력한 경우 이 서브태스크에서는 정답으로 인정됩니다.</p>
+
+<p><strong>[출력 조건]은 여전히 지켜야 함에 유의</strong>하세요. 정답이 <code>KIPA WINS</code>일 때 <code>KIPA IS CUTE</code>를 출력하더라도 🥰 정답으로 인정되지 않습니다. 😢</p>
+
+### 서브태스크 2 (8369점)
+
+<p>이 서브태스크의 입력에는 <code>.</code>이 없습니다. 채점 방식은 출력 란의 <strong>[채점 규칙]</strong>을 따릅니다.</p>
+
+### 서브태스크 3 (5581점)
+
+<p>이 서브태스크에서는 <em>T</em> ≤ 50 000입니다.</p>
+
+<p>더불어 이 서브태스크에서는 각 테스트 케이스의 채점을 다음과 같은 방식으로 진행합니다.</p>
+
+<ol>
+<li>먼저 정답과 출력의 <strong>둘째</strong> 단어가 일치하는지 확인합니다. 불일치하면 <span class="result-text result-wa">틀렸습니다</span>를 받습니다.</li>
+<li>일치한다면, 정답의 <strong>둘째</strong> 단어가 <code>WINS</code>인지 확인합니다. 그렇다면 이 테스트 케이스는 맞은 것으로 처리됩니다.</li>
+<li>그렇지 않다면, 정답과 출력의 <strong>첫째</strong> 단어가 일치하는지 확인합니다. 그렇다면 이 테스트 케이스는 맞은 것으로 처리되고, 그렇지 않으면 <span class="result-text result-wa">틀렸습니다</span>를 받습니다.</li>
+</ol>
+
+<p>예를 들어, 정답이 <code>HAVANA WINS</code>이고, <code>KIPA WINS</code>를 출력한 경우 이 서브태스크에서는 정답으로 인정됩니다.</p>
+
+<p>서브태스크 1과 마찬가지로 <strong>[출력 조건]은 여전히 지켜야 합니다</strong>. 정답이 <code>KIPA WINS</code>일 때 <code>KIPA WINS A MILLION DOLLAR</code>를 출력하더라도 🤑 정답으로 인정되지 않습니다. 😠</p>
+
+### 서브태스크 4 (11161점)
+
+<p>추가적인 제약 조건이 없습니다. 채점 방식은 출력 란의 <strong>[채점 규칙]</strong>을 따릅니다.</p>
+
+### 서브태스크 5 (2791점)
+
+<p>추가적인 제약 조건이 없습니다. 이 서브태스크에서는 각 테스트 케이스의 채점은 <strong>[채점 규칙]</strong>을 따르나, 규칙에 따라 모든 테스트 케이스가 맞은 것으로 처리된 경우 다음과 같은 방식에 따라 최종 채점 결과를 결정합니다.</p>
+
+<ol>
+<li>소스 코드의 길이가 2 023바이트를 넘으면 <span class="result-text result-wa">틀렸습니다</span>를 받습니다.</li>
+<li>아니라면 <span class="result-text result-ac">맞았습니다!!</span>를 받습니다.</li>
+</ol>
 
