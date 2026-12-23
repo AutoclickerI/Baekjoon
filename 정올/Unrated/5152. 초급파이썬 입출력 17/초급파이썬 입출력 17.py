@@ -1,1 +1,1 @@
-print(open(0).read().replace(*'\n '))
+print(input(input()+' '))
