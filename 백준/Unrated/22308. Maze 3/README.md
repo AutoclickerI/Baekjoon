@@ -1,10 +1,10 @@
 # [Unrated] Maze 3 - 22308 
 
-[문제 링크](https://www.acmicpc.net/problem/22308) 
+[문제 링크](https://acmicpc.net/problem/22308) 
 
 ### 성능 요약
 
-메모리: 4528 KB, 시간: 0 ms
+메모리: 2712 KB, 시간: 1 ms, 언어: Text, 점수: 9점
 
 ### 분류
 
@@ -12,7 +12,7 @@
 
 ### 제출 일자
 
-2024년 9월 30일 14:27:29
+2026년 12월 23일 23:00:26
 
 ### 문제 설명
 
@@ -48,7 +48,7 @@
 ##########
 </pre>
 
-<p>Below, for illustration purposes only, we mark the entrance <code>E</code>, the core <code>C</code> and remainder of the path using <code>+</code>. The path length is 12.</p>
+<p>Below, for illustration purposes only, we mark the entrance&nbsp;<code>E</code>, the core&nbsp;<code>C</code>&nbsp;and remainder of the path using&nbsp;<code>+</code>. The path length is 12.</p>
 
 <pre>#EX#######
 #+#X#C+.##
@@ -58,9 +58,9 @@
 ##########
 </pre>
 
-<p>The folder <code>/home/ioi2010-contestant/maze</code> contains several text files named <code>field1.txt</code> <code>field2.txt</code> etc. containing maps of cornfields. You are to copy them to files named <code>maze1.txt</code> <code>maze2.txt</code> etc., and transform them into valid mazes by replacing some of the # symbols by periods.</p>
+<p>The folder&nbsp;<code>/home/ioi2010-contestant/maze</code>&nbsp;contains several text files named&nbsp;<code>field1.txt</code>&nbsp;<code>field2.txt</code>&nbsp;etc. containing maps of cornfields. You are to copy them to files named&nbsp;<code>maze1.txt</code>&nbsp;<code>maze2.txt</code>&nbsp;etc., and transform them into valid mazes by replacing some of the # symbols by periods.</p>
 
-<p>The file <a href="https://upload.acmicpc.net/9e3be3d4-00c7-42bb-ad7c-a27cd1452299/">field3.txt</a> represents a field of size 100x100. Create a maze for this field named <code>maze3.txt</code> that has a shortest path from the entrance to the core of length P. Your score for this subtask will be the minimum of 11 and 10<sup>P/4000</sup>.</p>
+<p>The file&nbsp;<a href="https://upload.acmicpc.net/9e3be3d4-00c7-42bb-ad7c-a27cd1452299/">field3.txt</a>&nbsp;represents a field of size 100x100. Create a maze for this field named&nbsp;<code>maze3.txt</code>&nbsp;that has a shortest path from the entrance to the core of length P. Your score for this subtask will be the minimum of 11 and 10<sup>P/4000</sup>.</p>
 
 ### 입력 
 
