@@ -1,0 +1,1 @@
+print(*[input()[:-1]+input()]*3,sep='\n')
