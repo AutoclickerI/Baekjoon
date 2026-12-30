@@ -1,0 +1,1 @@
+print((input()and input())+(input()and input()))
